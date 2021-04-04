@@ -1,18 +1,25 @@
 # Leg Assembly
 This section explains how to assemble the robot's legs. It is suggested to follow these instructions in the order they are shown to facilitate the assembly process. The steps to follow are the same for the right and left side legs.
 
-## Humerus motor calibration
+## Shoulder, Humerus and Tibia servo motor calibration before assembly
+
 ### Parts needed
 * Appropriate electrical wires for electrical connections (See image for reference)
 * Arduino Mega2560 (1)
 * Power supply (1)
-* Servo motor (4)
+* Servo motor (12)
 * Servo motor driver (1)
-* Servo motor horn (4)
+* Servo motor horn (12)
 
-### Assembly steps
-* Once the 4 servo motors are connected to the power supply and the PWM outputs of the motor driver, send a 135 degrees target to the motors
-* Insert the motor horns on the rotating shaft of the servo motors.  (See image for reference)
+### Shoulder servo motor calibration assembly steps
+
+### Humerus servo motor calibration assembly steps
+* Connect 4 servos to the motor driver and power supply
+* Send a 135 degrees target to the servo motors
+* Insert the motor horns on the rotating shafts of the servo motors at a 90 degree angle
+  * 2 (See image for reference)
+
+### Tibia servo motor calibration assembly steps
 
 ## Humerus
 ### Parts needed
@@ -24,8 +31,8 @@ This section explains how to assemble the robot's legs. It is suggested to follo
 
 
 ### Assembly steps
-* Insert motor in humerus
-* Add 1 M4 screw on either side of the servo motor
+* Insert the servo motor into the humerus
+* Add 1 M4 screw on both extremities of the servo motor
 * Tighten both screws with the M4 nuts
 * Insert a pivot cylinder in the humerus
 
@@ -46,7 +53,7 @@ This section explains how to assemble the robot's legs. It is suggested to follo
 * Insert the motor horn of the servo motor previously assembled into the shoulder - servo motor part
 * Tighten the servo horn with the 2 M2 screws
 * Insert a servo motor into the shoulder - servo motor part
-* Add 1 M4 screw on either side of the servo motor
+* Add 1 M4 screw on both extremities of the servo motor
 * Tighten both screws with the M4 nuts
 * Insert a pivot cylinder in the shoulder - servo motor part
 * Add the bearing into the shoulder - bearing part
