@@ -34,7 +34,10 @@ This section explains how to assemble the robot's legs. It is suggested to follo
 * Shoulder - servo motor part (1)
 * Shoulder - bearing part (1)
 * Servo motor (1)
+* Bearing (1)
 * M2x12mm screw (2)
+* M3x30mm (2)
+* M3 nut (2)
 * M4x20mm screw (2)
 * M4 nut (2)
 * Pivot cylinder (1)
@@ -45,5 +48,10 @@ This section explains how to assemble the robot's legs. It is suggested to follo
 * Insert a servo motor into the shoulder - servo motor part
 * Add 1 M4 screw on either side of the servo motor
 * Tighten both screws with the M4 nuts
+* Insert a pivot cylinder in the shoulder - servo motor part
+* Add the bearing into the shoulder - bearing part
+* Insert the bearing into the pivot cylinder located on the humerus
+* Align both shoulder parts and add both M3 screws
+* Tighten both screws with the M3 nuts
 
 
