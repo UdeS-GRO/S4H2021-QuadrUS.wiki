@@ -2,6 +2,7 @@
 This section explains how to assemble the robot's legs. It is suggested to follow these instructions in the order they are shown to facilitate the assembly process. The steps to follow are the same for the right and left side legs.
 
 ## Shoulder, Humerus and Tibia servo motor calibration before assembly
+The servo motors must be calibrated before being assembled to ensure optimal operating ranges. The code used to calibrate the servo motors is available at **................. (ADD LINK) ................**
 
 ### Parts needed
 * Appropriate electrical wires for electrical connections (See image for reference)
