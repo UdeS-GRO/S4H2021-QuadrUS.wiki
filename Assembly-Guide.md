@@ -116,3 +116,15 @@ The servo motors must be calibrated before being assembled to ensure optimal ope
 * Tighten the servo horn with the 2 M2 screws
 * Insert the bearing into the bearing bloc
 * Insert the bearing onto the shoulder's pivot cylinder
+
+# Body Assembly
+This section explains how to assemble the robot's body. It is suggested to follow these instructions in the order they are shown to facilitate the assembly process.
+
+## Assembling the wooden body
+### Parts needed
+* 
+*
+*
+*
+
+## Adding the electrical components
