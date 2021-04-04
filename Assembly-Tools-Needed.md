@@ -1,1 +1,0 @@
-Here is a list of tools required to assemble the robot.
