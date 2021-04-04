@@ -35,7 +35,7 @@ The servo motors must be calibrated before being assembled to ensure optimal ope
 * Humerus (1)
 * Servo motor (1)
 * Pivot cylinder (1)
-* M4x25mm screw (2)
+* M4x25mm socket head cap screw (2)
 * M4 nut (2)
 
 ### Assembly steps
@@ -50,10 +50,10 @@ The servo motors must be calibrated before being assembled to ensure optimal ope
 * Shoulder - bearing part (1)
 * Servo motor (1)
 * Bearing (1)
-* M2x12mm screw (2)
-* M3x30mm (2)
+* M2x12mm socket head cap screw (2)
+* M3x30mm socket head cap screw (2)
 * M3 nut (2)
-* M4x20mm screw (2)
+* M4x20mm socket head cap screw (2)
 * M4 nut (2)
 * Pivot cylinder (1)
 
@@ -74,12 +74,45 @@ The servo motors must be calibrated before being assembled to ensure optimal ope
 * Tibia - leg (1)
 * Tibia - bearing part (1)
 * Tibia - foot (1)
+* Knee - bearing part (1)
+* Knee - servo horn part (1)
 * Servo motor (1)
 * Bearing (1)
-* M2x8mm screw (2)
-* M4x25mm screw (1)
-* M4x30mm screw (3)
+* M2x8mm socket head cap screw (2)
+* M3x15mm screw (1)
+* M3 flat washer (1)
+* M4x25mm socket head cap screw (1)
+* M4x30mm socket head cap screw (3)
 * M4 nut (4)
 * Pivot cylinder (1)
 
+### Assembly steps
+* Insert the servo motor into the tibia - leg
+* Add the tibia - bearing part
+  * Make sure that the wires pass through the top side of the part, see image for reference
+* Add 1 M4 screw on both extremities of the servo motor
+* Tighten both screws with the M4 nuts
+* Insert the servo motor horn into the knee - servo horn part
+* Tighten the servo horn with the 2 M2 screws
+* Insert the bearing into the tibia - bearing part
+* Insert the pivot cylinder into the bearing
+* Insert the pivot cylinder into the knee - bearing part
+* Take the assembled humerus-shoulder and align the humerus holes with the knee holes
+* Add 2 M4 screws into the knee parts and the humerus
+* Tighten both screws with the M4 nuts
+* Align the tibia - foot with the tibia - leg
+* Insert the M3 flat washer in the foot's hole
+* Tighten with the M3 screw
 
+## Body fixtures
+### Parts needed
+* Servo horn bloc (1)
+* Bearing bloc (2)
+* Bearing (1)
+* M2x20mm socket head cap screw (2)
+
+### Assembly steps
+* Take the assembled humerus-shoulder and insert the servo horn bloc onto the servo horn of the shoulder's servo motor
+* Tighten the servo horn with the 2 M2 screws
+* Insert the bearing into the bearing bloc
+* Insert the bearing onto the shoulder's pivot cylinder
