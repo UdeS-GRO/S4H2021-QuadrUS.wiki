@@ -1,0 +1,1 @@
+![Leg Anatomy](file:///C:/Users/CV_PC/OneDrive%20-%20USherbrooke/S4%20GRO/Projet/Guide%20assemblage/Anatomy%20patte.JPG)
