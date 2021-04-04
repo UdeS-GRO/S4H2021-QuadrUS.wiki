@@ -13,14 +13,22 @@ The servo motors must be calibrated before being assembled to ensure optimal ope
 * Servo motor horn (12)
 
 ### Shoulder servo motor calibration assembly steps
+* Connect 4 servos to the motor driver and power supply
+* Send a 135 degrees target to the servo motors
+* Insert the motor horns on the rotating shafts of the servo motors at a 90 degree angle
+  * Two of each at opposite sides for right and left side legs (See image for reference)
 
 ### Humerus servo motor calibration assembly steps
 * Connect 4 servos to the motor driver and power supply
 * Send a 135 degrees target to the servo motors
 * Insert the motor horns on the rotating shafts of the servo motors at a 90 degree angle
-  * 2 (See image for reference)
+  * Two of each at opposite sides for right and left side legs (See image for reference)
 
 ### Tibia servo motor calibration assembly steps
+* Connect 4 servos to the motor driver and power supply
+* Send a 135 degrees target to the servo motors
+* Insert the motor horns on the rotating shafts of the servo motors at a 45 degree angle
+  * Two of each at opposite sides for right and left side legs (See image for reference)
 
 ## Humerus
 ### Parts needed
@@ -29,7 +37,6 @@ The servo motors must be calibrated before being assembled to ensure optimal ope
 * Pivot cylinder (1)
 * M4x25mm screw (2)
 * M4 nut (2)
-
 
 ### Assembly steps
 * Insert the servo motor into the humerus
@@ -51,7 +58,7 @@ The servo motors must be calibrated before being assembled to ensure optimal ope
 * Pivot cylinder (1)
 
 ### Assembly steps
-* Insert the motor horn of the servo motor previously assembled into the shoulder - servo motor part
+* Insert the motor horn of the servo motor previously assembled with the humerus into the shoulder - servo motor part
 * Tighten the servo horn with the 2 M2 screws
 * Insert a servo motor into the shoulder - servo motor part
 * Add 1 M4 screw on both extremities of the servo motor
@@ -61,5 +68,18 @@ The servo motors must be calibrated before being assembled to ensure optimal ope
 * Insert the bearing into the pivot cylinder located on the humerus
 * Align both shoulder parts and add both M3 screws
 * Tighten both screws with the M3 nuts
+
+## Tibia
+### Parts needed
+* Tibia - leg (1)
+* Tibia - bearing part (1)
+* Tibia - foot (1)
+* Servo motor (1)
+* Bearing (1)
+* M2x8mm screw (2)
+* M4x25mm screw (1)
+* M4x30mm screw (3)
+* M4 nut (4)
+* Pivot cylinder (1)
 
 
