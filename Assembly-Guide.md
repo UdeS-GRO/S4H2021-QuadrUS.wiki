@@ -122,9 +122,27 @@ This section explains how to assemble the robot's body. It is suggested to follo
 
 ## Assembling the wooden body
 ### Parts needed
+* Top body part (1)
+* Bottom body part (1)
+* Longitudinal beam (2)
+* Access panel (2)
+* Access panel hinge (2)
+* Access panel lock (2)
+* C-clamp (4)
+* Wood glue
+* M3x8mm screw (2)
+
+### Assembly steps
+* Add glue to the top body part along both of the longitudinal holes
+* Insert one longitudinal beam into the top body part longitudinal holes
+  * Use hammer to ease insertion of the beam
+* Insert the second longitudinal beam into the top body part longitudinal holes
+  * Use hammer to ease insertion of the beam
+* Add glue to the bottom body part along both of the longitudinal holes
+* Insert the longitudinal beams into the bottom body part longitudinal holes
+  * Use hammer to ease insertion of the beams
+* Hold the parts together with C-clamps for as long as recommended by the glue manufacturer
 * 
-*
-*
-*
 
 ## Adding the electrical components
+### Parts needed
