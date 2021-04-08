@@ -7,6 +7,7 @@ The servo motors must be calibrated before being assembled to ensure optimal ope
 ### Parts needed
 * Appropriate electrical wires for electrical connections (See image for reference)
 * Arduino Mega2560 (1)
+* Raspberry Pi (1) [3b and up]
 * Power supply (1)
 * Servo motor (12)
 * Servo motor driver (1)
