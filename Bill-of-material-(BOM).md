@@ -8,6 +8,11 @@ Parts to buy :
 * 12x Servo Motors ([The one we used](https://www.amazon.ca/-/fr/servomoteurs-num%C3%A9riques-%C3%A9tanches-DS3225-servomoteur/dp/B088GV6VND/ref=sr_1_25?__mk_fr_CA=%C3%85M%C3%85%C5%BD%C3%95%C3%91&dchild=1&keywords=servo+25k+domains&qid=1611441988&s=toys&sr=1-25))
 * 12x Servo Horns (Came with the servo motors)
 
+Parts to cut :
+* 1x [Top of Body]()
+* 1x [Bottom of Body]()
+* 2x [Sides of Body]()
+
 Parts to print :
 * 4x [Bearing Support @ Body]()
 * 4x [Servo Horn Support @ Body]()
