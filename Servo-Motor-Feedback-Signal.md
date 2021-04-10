@@ -5,8 +5,7 @@ This section will explain how to obtain a feedback from the servo motors if ther
 # Items needed
 * Soldering iron
 * Thin soldering wire
-* Multi-strand wire, 12" long (12)
-  * **ADD WIRE GAUGE**
+* Multi-strand 22 gauge wire, 12" long (12)
 * Servo motor (12)
 * A Phillips head screwdriver or the appropriate screw driver for your servo motor
 * A wire stripper
