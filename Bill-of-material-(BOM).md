@@ -1,6 +1,12 @@
 Parts to buy : 
-* Arduino Mega2560
-* Raspberry Pi [3b and up]
+* 1x Arduino Mega2560 ([The one we used]())
+* 1x Raspberry Pi [3b and up] ([The one we used]())
+* 1x Power Supply (12V) ([The one we used]())
+* 1x Step-down converter to 5V (for the Raspberry Pi) ([The one we used]())
+* 1x Step-down converter to 6.8V (for the motors) ([The one we used]())
+* 1x Servo Motor Driver ([The one we used]())
+* 12x Servo Motors ([The one we used]())
+* 12x Servo Horns (Came with the servo motors)
 
 Parts to print :
 * 4x [Bearing Support @ Body]()
