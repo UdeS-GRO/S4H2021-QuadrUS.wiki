@@ -10,27 +10,27 @@ Parts to buy :
 
 Parts to cut :
 * 1x [Top of Body]()
-* 1x [Bottom of Body]()
+* 1x [Bottom of Body](https://github.com/olivierfournier2/S4H2021-QuadrUS/blob/main/CAD/Body/corps_bottom.SLDPRT)
 * 2x [Sides of Body]()
 
 Parts to print :
-* 4x [Bearing Support @ Body]()
-* 4x [Servo Horn Support @ Body]()
-* 2x [Bearing Support @ Left Hip]()
-* 2x [Servo Horn Support @ Left Hip]()
-* 2x [Bearing Support @ Right Hip]()
-* 2x [Servo Horn Support @ Right Hip]()
-* 2x [Shaft for Bearing Support @ Left Knee]()
-* 2x [Servo Horn Support @ Left Knee]()
-* 2x [Shaft for Bearing Support @ Right Knee]()
-* 2x [Servo Horn Support @ Right Knee]()
-* 2x [Left Humerus]()
-* 2x [Right Humerus]()
-* 2x [Left Main Tibia]()
-* 2x [Left Motor Support Tibia]()
-* 2x [Right Main Tibia]()
-* 2x [Right Motor Support Tibia]()
-* 12x [Shaft for Bearing]()
-* 4x [Foot ends]() **
+* 4x [Bearing Support @ Body](https://github.com/olivierfournier2/S4H2021-QuadrUS/blob/main/CAD/Body/Bloc_bearing.STL)
+* 4x [Servo Horn Support @ Body](https://github.com/olivierfournier2/S4H2021-QuadrUS/blob/main/CAD/Body/Bloc_helice.STL)
+* 2x [Bearing Support @ Left Hip](https://github.com/olivierfournier2/S4H2021-QuadrUS/blob/main/CAD/Left%20Leg/Hanche_V3-Hanche_bearing.STL)
+* 2x [Servo Horn Support @ Left Hip](https://github.com/olivierfournier2/S4H2021-QuadrUS/blob/main/CAD/Left%20Leg/Hanche_V3-Hanche_helice.STL)
+* 2x [Bearing Support @ Right Hip](https://github.com/olivierfournier2/S4H2021-QuadrUS/blob/main/CAD/Right%20Leg/Hanche_V3_D2-Stock-Hanche_V3-2.STL)
+* 2x [Servo Horn Support @ Right Hip](https://github.com/olivierfournier2/S4H2021-QuadrUS/blob/main/CAD/Right%20Leg/Hanche_V3_D2-Stock-Hanche_V3-1.STL)
+* 2x [Shaft for Bearing Support @ Left Knee](https://github.com/olivierfournier2/S4H2021-QuadrUS/blob/main/CAD/Left%20Leg/Femur_V3-Bearing.STL)
+* 2x [Servo Horn Support @ Left Knee](https://github.com/olivierfournier2/S4H2021-QuadrUS/blob/main/CAD/Left%20Leg/Femur_V3-Helice.STL)
+* 2x [Shaft for Bearing Support @ Right Knee](https://github.com/olivierfournier2/S4H2021-QuadrUS/blob/main/CAD/Right%20Leg/Femur_V3_D-Stock-Femur_V3-2.STL)
+* 2x [Servo Horn Support @ Right Knee](https://github.com/olivierfournier2/S4H2021-QuadrUS/blob/main/CAD/Right%20Leg/Femur_V3_D-Stock-Femur_V3-3.STL)
+* 2x [Left Humerus](https://github.com/olivierfournier2/S4H2021-QuadrUS/blob/main/CAD/Left%20Leg/Femur_V3-Femur.STL)
+* 2x [Right Humerus](https://github.com/olivierfournier2/S4H2021-QuadrUS/blob/main/CAD/Right%20Leg/Femur_V3_D-Stock-Femur_V3-1.STL)
+* 2x [Left Main Tibia](https://github.com/olivierfournier2/S4H2021-QuadrUS/blob/main/CAD/Left%20Leg/Tibia_V3-Tibia_patte.STL)
+* 2x [Left Motor Support Tibia](https://github.com/olivierfournier2/S4H2021-QuadrUS/blob/main/CAD/Left%20Leg/Tibia_V3-Tibia_bearing.STL)
+* 2x [Right Main Tibia](https://github.com/olivierfournier2/S4H2021-QuadrUS/blob/main/CAD/Right%20Leg/Tibia_V3_D-Stock-Tibia_V3-1.STL)
+* 2x [Right Motor Support Tibia](https://github.com/olivierfournier2/S4H2021-QuadrUS/blob/main/CAD/Right%20Leg/Tibia_V3_D-Stock-Tibia_V3-2.STL)
+* 12x [Shaft for Bearing](https://github.com/olivierfournier2/S4H2021-QuadrUS/blob/main/CAD/Right%20Leg/Hanche_V3_D%20-%20Cylinde_bearing-1.STL)
+* 4x [Foot ends](https://github.com/olivierfournier2/S4H2021-QuadrUS/blob/main/CAD/Left%20Leg/Embout_TPE_V3.STL) **
 
 ** All parts can be printed with your choice of material, we used PLA. The **foot ends** must be printed with a flexible filament, we used TPU.
