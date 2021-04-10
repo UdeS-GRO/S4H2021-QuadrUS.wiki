@@ -12,7 +12,7 @@ Parts to cut :
 * 1x [Top of Body](https://github.com/olivierfournier2/S4H2021-QuadrUS/blob/main/CAD/Body/corps_bottom.SLDPRT)
 * 1x [Bottom of Body](https://github.com/olivierfournier2/S4H2021-QuadrUS/blob/main/CAD/Body/Plaque_dessous.SLDPRT)
 * 2x [Sides of Body](https://github.com/olivierfournier2/S4H2021-QuadrUS/blob/main/CAD/Body/Barre.sldprt)
-*2x [Locks](https://github.com/olivierfournier2/S4H2021-QuadrUS/blob/main/CAD/Body/Lock.SLDPRT)
+* 2x [Locks](https://github.com/olivierfournier2/S4H2021-QuadrUS/blob/main/CAD/Body/Lock.SLDPRT)
 
 Parts to print :
 * 4x [Bearing Support @ Body](https://github.com/olivierfournier2/S4H2021-QuadrUS/blob/main/CAD/Body/Bloc_bearing.STL)
