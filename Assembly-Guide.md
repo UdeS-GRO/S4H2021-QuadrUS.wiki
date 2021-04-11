@@ -14,13 +14,13 @@ void loop() {
 
 
 ### Parts needed
-* Appropriate electrical wires for electrical connections (See image for reference)
-* Arduino Mega2560 (1)
-* Raspberry Pi (1)
-* Power supply (1)
-* Servo motor (12)
-* Servo motor driver (1)
-* Servo motor horn (12)
+* Appropriate electrical wires for electrical connections
+* 1x Arduino Mega2560
+* 1x Power supply
+* 1x Sep-down converter to 6.8V
+* 12x Servo motor
+* 1x Servo motor driver
+* 12x Servo motor horn
 
 ### Hip servo motor calibration assembly steps
 * Connect 4 servos to the motor driver and power supply
