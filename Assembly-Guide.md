@@ -39,21 +39,21 @@ void loop() {
 * Send a 135 degrees target to the servo motors
 * Insert the motor horns on the rotating shafts of the servo motors at a 90 degree angle
   * Two of each at opposite sides for right and left side legs (See image for reference)
-![31](https://user-images.githubusercontent.com/56129292/114315019-208bbf00-9acb-11eb-9ba0-e6977aacbd47.jpg)
+![hip_calib](https://user-images.githubusercontent.com/56129292/114315019-208bbf00-9acb-11eb-9ba0-e6977aacbd47.jpg)
 
 ### Femur servo motor calibration assembly steps
 * Connect 4 servos to the motor driver and power supply
 * Send a 135 degrees target to the servo motors
 * Insert the motor horns on the rotating shafts of the servo motors at a 90 degree angle
   * Two of each at opposite sides for right and left side legs (See image for reference)
-![22](https://user-images.githubusercontent.com/56129292/114315030-22558280-9acb-11eb-94e6-fcfae0aeb883.jpg)
+![femur_calib](https://user-images.githubusercontent.com/56129292/114315030-22558280-9acb-11eb-94e6-fcfae0aeb883.jpg)
 
 ### Tibia servo motor calibration assembly steps
 * Connect 4 servos to the motor driver and power supply
 * Send a 135 degrees target to the servo motors
 * Insert the motor horns on the rotating shafts of the servo motors at a 45 degree angle
   * Two of each at opposite sides for right and left side legs (See image for reference)
-![21](https://user-images.githubusercontent.com/56129292/114315031-22558280-9acb-11eb-9798-d8d9de129e5c.jpg)
+![tibia_calib](https://user-images.githubusercontent.com/56129292/114315031-22558280-9acb-11eb-9798-d8d9de129e5c.jpg)
 
 # Leg Assembly
 This section explains how to assemble the robot's legs. It is suggested to follow these instructions in the order they are shown to facilitate the assembly process. The steps to follow are the same for the right and left side legs.
@@ -76,8 +76,7 @@ Assemble all the 3D prints needed for the 4 legs.
 * Tighten both screws with the M4 nuts
 * Insert a pivot cylinder in the Femur
 
-![Femur_Installation](https://user-images.githubusercontent.com/56129292/114315027-21bcec00-9acb-11eb-923e-d6a89e72e45b.jpg)
-
+![Femur_Installation](https://user-images.githubusercontent.com/56129292/114315028-22558280-9acb-11eb-9490-ad0dee42ef00.jpg)
 ### Hip
 #### Parts needed
 * Hip - servo motor part (1)
@@ -98,9 +97,11 @@ Assemble all the 3D prints needed for the 4 legs.
 <br> Here is a close-up without the Femur to show this assembly step.
 ![close-up](https://user-images.githubusercontent.com/56129292/114315029-22558280-9acb-11eb-8f4e-4e647d719c3c.jpg)
 
-* Insert a servo motor into the hip - servo motor part
+* Insert a servo motor into the hip
 * Add 1 M4 screw on both extremities of the servo motor
 * Tighten both screws with the M4 nuts
+![hip_insertion](https://user-images.githubusercontent.com/56129292/114315024-21bcec00-9acb-11eb-9a8f-b65c1286fe56.jpg)
+
 * Insert a pivot cylinder in the hip - servo motor part
 * Add the bearing into the hip - bearing part
 * Insert the bearing into the pivot cylinder located on the Femur
