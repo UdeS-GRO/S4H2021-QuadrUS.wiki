@@ -8,7 +8,7 @@
 ![25](https://user-images.githubusercontent.com/56129292/114315027-21bcec00-9acb-11eb-923e-d6a89e72e45b.jpg)
 ![24](https://user-images.githubusercontent.com/56129292/114315028-22558280-9acb-11eb-9490-ad0dee42ef00.jpg)
 ![23](https://user-images.githubusercontent.com/56129292/114315029-22558280-9acb-11eb-8f4e-4e647d719c3c.jpg)
-![22](https://user-images.githubusercontent.com/56129292/114315030-22558280-9acb-11eb-94e6-fcfae0aeb883.jpg)
+
 ![21](https://user-images.githubusercontent.com/56129292/114315031-22558280-9acb-11eb-9798-d8d9de129e5c.jpg)
 ![20](https://user-images.githubusercontent.com/56129292/114314607-69db0f00-9ac9-11eb-817e-217f9e7902ea.jpg)
 ![19](https://user-images.githubusercontent.com/56129292/114314608-6a73a580-9ac9-11eb-83f2-0c6cb4cb56de.jpg)
