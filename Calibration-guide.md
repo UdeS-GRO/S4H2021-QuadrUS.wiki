@@ -2,7 +2,7 @@
 In **[qd_hw_config.h](https://github.com/olivierfournier2/S4H2021-QuadrUS/blob/main/arduino/include/qd_hw_config.h)** inside the **include folder** situated in the Arduino code, there is an array named **compensationArrayMec** to add small compensations to every joints and calibrate the initial position.
 ## How to calibrate the initial position (mechanical compensations) :
 - Send the code to the Arduino as it is with PlatformIO (this line should be in the setup **moveMotor(initPositions);**)
-- The robot should be in his initial position but with slight offsets (_Hip and Tibia_ **parallel** to the body | _Femur_ **perpendicular** to the body)
+- The robot should be in his initial position but with slight offsets due to the assembly (_Hip and Tibia_ **parallel** to the body | _Femur_ **perpendicular** to the body)
 - Play with the values in **compensationArrayMec** to get rid of these offsets and get a straight initial position
 # Rotations orientation of the joints
 ### Right side
