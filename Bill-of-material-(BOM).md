@@ -46,6 +46,8 @@ Hardware :
    * 12x Flanged Bearing --> ID: 1/4" OD: 1/2"
    * 32x M5 Washers
    * Dupont Connector Set
+      * 15x Four Pin Female Connector
+      * 4x Three Pin Female Connector
    * Protoboard 10cm x 9cm
 
 Parts to print :
