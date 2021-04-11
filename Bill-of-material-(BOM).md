@@ -9,11 +9,11 @@ Parts to buy :
 * 12x Servo Horns (Came with the servo motors)
 * 1x Emergency kill switch ([The one we used](https://www.amazon.ca/-/fr/gp/product/B07VNDPZ9W/ref=ox_sc_act_title_1?smid=AGOSLUO29ZUJ2&psc=1&fbclid=IwAR3o-4xu-l_2mId0HMeC93QAH9ER0CKUQJ2r_EQg4QcUb1372cVHdh8eD_4))
 
-Parts to cut :
-* 1x [Top of Body](https://github.com/olivierfournier2/S4H2021-QuadrUS/blob/main/CAD/Body/TopOfBody.DXF)
-* 1x [Bottom of Body](https://github.com/olivierfournier2/S4H2021-QuadrUS/blob/main/CAD/Body/BottomOfBody.DXF)
-* 2x [Sides of Body](https://github.com/olivierfournier2/S4H2021-QuadrUS/blob/main/CAD/Body/SidesOFBody.DXF)
-* 2x [Locks](https://github.com/olivierfournier2/S4H2021-QuadrUS/blob/main/CAD/Body/Lock.DXF)
+Wood parts to cut :
+* 1x [Top of Body](https://github.com/olivierfournier2/S4H2021-QuadrUS/blob/main/CAD/Corps/TopOfBody.DXF)
+* 1x [Bottom of Body](https://github.com/olivierfournier2/S4H2021-QuadrUS/blob/main/CAD/Corps/BottomOfBody.DXF)
+* 2x [Sides of Body](https://github.com/olivierfournier2/S4H2021-QuadrUS/blob/main/CAD/Corps/SidesOFBody.DXF)
+* 2x [Locks](https://github.com/olivierfournier2/S4H2021-QuadrUS/blob/main/CAD/Corps/Lock.DXF)
 
 Electrical wiring : 
 * Wire : 
