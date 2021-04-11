@@ -5,7 +5,7 @@
 ![28](https://user-images.githubusercontent.com/56129292/114315023-21245580-9acb-11eb-9c54-7164012e8237.jpg)
 ![27](https://user-images.githubusercontent.com/56129292/114315024-21bcec00-9acb-11eb-9a8f-b65c1286fe56.jpg)
 ![26](https://user-images.githubusercontent.com/56129292/114315026-21bcec00-9acb-11eb-8852-2d3668ad3ebd.jpg)
-![25](https://user-images.githubusercontent.com/56129292/114315027-21bcec00-9acb-11eb-923e-d6a89e72e45b.jpg)
+
 ![24](https://user-images.githubusercontent.com/56129292/114315028-22558280-9acb-11eb-9490-ad0dee42ef00.jpg)
 ![23](https://user-images.githubusercontent.com/56129292/114315029-22558280-9acb-11eb-8f4e-4e647d719c3c.jpg)
 
