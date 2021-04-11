@@ -32,18 +32,21 @@ void loop() {
 * Send a 135 degrees target to the servo motors
 * Insert the motor horns on the rotating shafts of the servo motors at a 90 degree angle
   * Two of each at opposite sides for right and left side legs (See image for reference)
+![31](https://user-images.githubusercontent.com/56129292/114315019-208bbf00-9acb-11eb-9ba0-e6977aacbd47.jpg)
 
 ### Femur servo motor calibration assembly steps
 * Connect 4 servos to the motor driver and power supply
 * Send a 135 degrees target to the servo motors
 * Insert the motor horns on the rotating shafts of the servo motors at a 90 degree angle
   * Two of each at opposite sides for right and left side legs (See image for reference)
+![22](https://user-images.githubusercontent.com/56129292/114315030-22558280-9acb-11eb-94e6-fcfae0aeb883.jpg)
 
 ### Tibia servo motor calibration assembly steps
 * Connect 4 servos to the motor driver and power supply
 * Send a 135 degrees target to the servo motors
 * Insert the motor horns on the rotating shafts of the servo motors at a 45 degree angle
   * Two of each at opposite sides for right and left side legs (See image for reference)
+![21](https://user-images.githubusercontent.com/56129292/114315031-22558280-9acb-11eb-9798-d8d9de129e5c.jpg)
 
 # Leg Assembly
 This section explains how to assemble the robot's legs. It is suggested to follow these instructions in the order they are shown to facilitate the assembly process. The steps to follow are the same for the right and left side legs.
