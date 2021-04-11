@@ -20,7 +20,10 @@ void loop() {
 * 1x Step-down converter to 6.8V
 * 12x Servo motor
 * 1x Servo motor driver
+* 12x Flanged Bearing --> ID: 1/4" OD: 1/2"
 * 12x Servo motor horn
+* All the 3D printed parts for the four legs :
+![32](https://user-images.githubusercontent.com/56129292/114315018-1ff32880-9acb-11eb-834b-597e6b9e701b.jpg)
 
 ### Hip servo motor calibration assembly steps
 * Connect 4 servos to the motor driver and power supply
