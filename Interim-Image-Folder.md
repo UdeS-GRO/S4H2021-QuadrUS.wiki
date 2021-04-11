@@ -2,10 +2,9 @@
 
 ![30](https://user-images.githubusercontent.com/56129292/114315020-208bbf00-9acb-11eb-8cdf-cb049a240bec.jpg)
 
-![27](https://user-images.githubusercontent.com/56129292/114315024-21bcec00-9acb-11eb-9a8f-b65c1286fe56.jpg)
 
 
-![24](https://user-images.githubusercontent.com/56129292/114315028-22558280-9acb-11eb-9490-ad0dee42ef00.jpg)
+
 
 
 
