@@ -1,4 +1,8 @@
 # Before assembly
+
+## Power supply cord preparation
+Please refer to [this video](https://www.youtube.com/watch?v=x-m1jsqIOPs) for the necessary preparation of the power supply cord.
+
 ## Killswitch installation on power supply
 The killswitch should be installed before beginning the assembly. The wiring connections are as follows. 
 ![killswitch_wiring_diagram](https://user-images.githubusercontent.com/77740867/114315156-92640880-9acb-11eb-800c-ae6a2440a9dc.png) <br>
