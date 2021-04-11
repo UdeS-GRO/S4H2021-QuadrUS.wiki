@@ -103,6 +103,7 @@ Assemble all the 3D prints needed for the 4 legs.
 ![hip_insertion](https://user-images.githubusercontent.com/56129292/114315024-21bcec00-9acb-11eb-9a8f-b65c1286fe56.jpg)
 
 * Insert a pivot cylinder in the hip - servo motor part
+![pivot_insertion](https://user-images.githubusercontent.com/56129292/114314628-6cd5ff80-9ac9-11eb-96eb-2bae48c3fd90.jpg)
 * Add the bearing into the hip - bearing part
 * Insert the bearing into the pivot cylinder located on the Femur
 * Align both hip parts and add both M3 screws
