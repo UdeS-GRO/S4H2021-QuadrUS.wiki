@@ -5,7 +5,7 @@ This section explains how to assemble the robot's legs. It is suggested to follo
 The killswitch should be installed before beginning the assembly. The wiring connections are as follows. 
 ![killswitch_wiring_diagram](https://user-images.githubusercontent.com/77740867/114315156-92640880-9acb-11eb-800c-ae6a2440a9dc.png) <br>
 The killswitch should be installed on the power supply firmly, we used tie wraps as shown below.
-![killswitch_installation](https://user-images.githubusercontent.com/56129292/114315286-482f5700-9acc-11eb-8fec-ebd9d4bd5db7.jpg)
+![killswitch_installation](https://user-images.githubusercontent.com/56129292/114315390-cbe94380-9acc-11eb-8c02-501c103b569d.jpg)
 
 ## Hip, Femur and Tibia servo motor calibration before assembly
 The servo motors must be calibrated before being assembled to ensure optimal operating ranges. The code used to calibrate the servo motors is available in the [Assembly Sub-Folder](https://github.com/olivierfournier2/S4H2021-QuadrUS/blob/main/Assembly/Setup_135/Setup_135.ino). The only thing to do is to plug the motor to be calibrated into its corresponding output in the PWM Servo Driver and change the **index 0** in the code below to the same index.
