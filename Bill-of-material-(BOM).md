@@ -33,7 +33,7 @@ Hardware :
    * 16x M5
 
 * Misc :
-   * Bearing --> ID: 1/4" OD: 1/2"
+   * 12x Bearing --> ID: 1/4" OD: 1/2"
    * 16x M5 Washers
 
 Parts to print :
