@@ -4,7 +4,7 @@ This section explains how to assemble the robot's legs. It is suggested to follo
 ## Killswitch installation on power supply
 The killswitch should be installed before beginning the assembly. The wiring connections are as follows. 
 ![killswitch_wiring_diagram](https://user-images.githubusercontent.com/77740867/114315156-92640880-9acb-11eb-800c-ae6a2440a9dc.png) <br>
-The killswitch should be installed on the power supply firmly, we used tie wraps as shown below.
+The killswitch should be installed firmly on the power supply, we used tie wraps as shown below.
 ![killswitch_installation](https://user-images.githubusercontent.com/56129292/114315390-cbe94380-9acc-11eb-8c02-501c103b569d.jpg)
 
 ## Hip, Femur and Tibia servo motor calibration before assembly
