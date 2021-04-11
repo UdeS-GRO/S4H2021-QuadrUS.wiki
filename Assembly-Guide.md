@@ -1,11 +1,15 @@
-# Leg Assembly
-This section explains how to assemble the robot's legs. It is suggested to follow these instructions in the order they are shown to facilitate the assembly process. The steps to follow are the same for the right and left side legs.
-
+# Before assembly
 ## Killswitch installation on power supply
 The killswitch should be installed before beginning the assembly. The wiring connections are as follows. 
 ![killswitch_wiring_diagram](https://user-images.githubusercontent.com/77740867/114315156-92640880-9acb-11eb-800c-ae6a2440a9dc.png) <br>
 The killswitch should be installed firmly on the power supply, we used tie wraps as shown below.
 ![killswitch_installation](https://user-images.githubusercontent.com/56129292/114315390-cbe94380-9acc-11eb-8c02-501c103b569d.jpg)
+
+# Leg Assembly
+This section explains how to assemble the robot's legs. It is suggested to follow these instructions in the order they are shown to facilitate the assembly process. The steps to follow are the same for the right and left side legs.
+
+Assemble all the 3D prints needed for the 4 legs.
+![3d_prints_layed_out](https://user-images.githubusercontent.com/56129292/114315018-1ff32880-9acb-11eb-834b-597e6b9e701b.jpg)
 
 ## Hip, Femur and Tibia servo motor calibration before assembly
 The servo motors must be calibrated before being assembled to ensure optimal operating ranges. The code used to calibrate the servo motors is available in the [Assembly Sub-Folder](https://github.com/olivierfournier2/S4H2021-QuadrUS/blob/main/Assembly/Setup_135/Setup_135.ino). The only thing to do is to plug the motor to be calibrated into its corresponding output in the PWM Servo Driver and change the **index 0** in the code below to the same index.
@@ -46,10 +50,6 @@ void loop() {
 * Send a 135 degrees target to the servo motors
 * Insert the motor horns on the rotating shafts of the servo motors at a 45 degree angle
   * Two of each at opposite sides for right and left side legs (See image for reference)
-
-## Assembly
-Assemble all the 3D prints needed for the 4 legs.
-![3d_prints_layed_out](https://user-images.githubusercontent.com/56129292/114315018-1ff32880-9acb-11eb-834b-597e6b9e701b.jpg)
 
 ### Femur
 #### Parts needed
