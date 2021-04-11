@@ -60,9 +60,9 @@ Parts to print :
 * 2x [Servo Horn Support @ Left Hip](https://github.com/olivierfournier2/S4H2021-QuadrUS/blob/main/CAD/Jambe%20gauche/Hanche_V3-Hanche_helice.STL)
 * 2x [Bearing Support @ Right Hip](https://github.com/olivierfournier2/S4H2021-QuadrUS/blob/main/CAD/Jambe%20droite/Hanche_V3_D2-Stock-Hanche_V3-2.STL)
 * 2x [Servo Horn Support @ Right Hip](https://github.com/olivierfournier2/S4H2021-QuadrUS/blob/main/CAD/Jambe%20droite/Hanche_V3_D2-Stock-Hanche_V3-1.STL)
-* 2x [Bearing Shaft Support @ Left Knee](https://github.com/olivierfournier2/S4H2021-QuadrUS/blob/main/CAD/Jambe%20gauche/Femur_V3-Bearing.STL)
+* 2x [Pivot Cylinder Support @ Left Knee](https://github.com/olivierfournier2/S4H2021-QuadrUS/blob/main/CAD/Jambe%20gauche/Femur_V3-Bearing.STL)
 * 2x [Servo Horn Support @ Left Knee](https://github.com/olivierfournier2/S4H2021-QuadrUS/blob/main/CAD/Jambe%20gauche/Femur_V3-Helice.STL)
-* 2x [Bearing Shaft Support @ Right Knee](https://github.com/olivierfournier2/S4H2021-QuadrUS/blob/main/CAD/Jambe%20droite/Femur_V3_D-Stock-Femur_V3-2.STL)
+* 2x [Pivot Cylinder Support @ Right Knee](https://github.com/olivierfournier2/S4H2021-QuadrUS/blob/main/CAD/Jambe%20droite/Femur_V3_D-Stock-Femur_V3-2.STL)
 * 2x [Servo Horn Support @ Right Knee](https://github.com/olivierfournier2/S4H2021-QuadrUS/blob/main/CAD/Jambe%20droite/Femur_V3_D-Stock-Femur_V3-3.STL)
 * 2x [Left Femur](https://github.com/olivierfournier2/S4H2021-QuadrUS/blob/main/CAD/Jambe%20gauche/Femur_V3-Femur.STL)
 * 2x [Right Femur](https://github.com/olivierfournier2/S4H2021-QuadrUS/blob/main/CAD/Jambe%20droite/Femur_V3_D-Stock-Femur_V3-1.STL)
@@ -70,7 +70,7 @@ Parts to print :
 * 2x [Left Motor Support Tibia](https://github.com/olivierfournier2/S4H2021-QuadrUS/blob/main/CAD/Jambe%20gauche/Tibia_V3-Tibia_bearing.STL)
 * 2x [Right Main Tibia](https://github.com/olivierfournier2/S4H2021-QuadrUS/blob/main/CAD/Jambe%20droite/Tibia_V3_D-Stock-Tibia_V3-1.STL)
 * 2x [Right Motor Support Tibia](https://github.com/olivierfournier2/S4H2021-QuadrUS/blob/main/CAD/Jambe%20droite/Tibia_V3_D-Stock-Tibia_V3-2.STL)
-* 12x [Bearing Shaft](https://github.com/olivierfournier2/S4H2021-QuadrUS/blob/main/CAD/Jambe%20droite/Hanche_V3_D%20-%20Cylinde_bearing-1.STL)
+* 12x [Pivot Cylinders](https://github.com/olivierfournier2/S4H2021-QuadrUS/blob/main/CAD/Jambe%20droite/Hanche_V3_D%20-%20Cylinde_bearing-1.STL)
 * 4x [Hinges](https://github.com/olivierfournier2/S4H2021-QuadrUS/blob/main/CAD/Corps/Hinge.STL)
 * 4x [Foot ends](https://github.com/olivierfournier2/S4H2021-QuadrUS/blob/main/CAD/Jambe%20gauche/Embout_TPE_V3.STL) **
 
