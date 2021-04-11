@@ -1,7 +1,7 @@
 # Leg Assembly
 This section explains how to assemble the robot's legs. It is suggested to follow these instructions in the order they are shown to facilitate the assembly process. The steps to follow are the same for the right and left side legs.
 
-## Shoulder, Femur and Tibia servo motor calibration before assembly
+## Hip, Femur and Tibia servo motor calibration before assembly
 The servo motors must be calibrated before being assembled to ensure optimal operating ranges. The code used to calibrate the servo motors is available in the [Assembly Sub-Folder](https://github.com/olivierfournier2/S4H2021-QuadrUS/blob/main/Assembly/Setup_135/Setup_135.ino). The only thing to do is to plug the motor to be calibrated into its corresponding output in the PWM Servo Driver and change the **index 0** in the code below to the same index.
 
 ```
@@ -22,7 +22,7 @@ void loop() {
 * Servo motor driver (1)
 * Servo motor horn (12)
 
-### Shoulder servo motor calibration assembly steps
+### Hip servo motor calibration assembly steps
 * Connect 4 servos to the motor driver and power supply
 * Send a 135 degrees target to the servo motors
 * Insert the motor horns on the rotating shafts of the servo motors at a 90 degree angle
@@ -54,10 +54,10 @@ void loop() {
 * Tighten both screws with the M4 nuts
 * Insert a pivot cylinder in the Femur
 
-## Shoulder
+## Hip
 ### Parts needed
-* Shoulder - servo motor part (1)
-* Shoulder - bearing part (1)
+* Hip - servo motor part (1)
+* Hip - bearing part (1)
 * Servo motor (1)
 * Bearing (1)
 * M2x12mm socket head cap screw (2)
@@ -68,15 +68,15 @@ void loop() {
 * Pivot cylinder (1)
 
 ### Assembly steps
-* Insert the motor horn of the servo motor previously assembled with the Femur into the shoulder - servo motor part
+* Insert the motor horn of the servo motor previously assembled with the Femur into the hip - servo motor part
 * Tighten the servo horn with the 2 M2 screws
-* Insert a servo motor into the shoulder - servo motor part
+* Insert a servo motor into the hip - servo motor part
 * Add 1 M4 screw on both extremities of the servo motor
 * Tighten both screws with the M4 nuts
-* Insert a pivot cylinder in the shoulder - servo motor part
-* Add the bearing into the shoulder - bearing part
+* Insert a pivot cylinder in the hip - servo motor part
+* Add the bearing into the hip - bearing part
 * Insert the bearing into the pivot cylinder located on the Femur
-* Align both shoulder parts and add both M3 screws
+* Align both hip parts and add both M3 screws
 * Tighten both screws with the M3 nuts
 
 ## Tibia
@@ -107,7 +107,7 @@ void loop() {
 * Insert the bearing into the tibia - bearing part
 * Insert the pivot cylinder into the bearing
 * Insert the pivot cylinder into the knee - bearing part
-* Take the assembled femur-shoulder and align the femur holes with the knee holes
+* Take the assembled femur-hip and align the femur holes with the knee holes
 * Add 2 M4 screws into the knee parts and the femur
 * Tighten both screws with the M4 nuts
 * Align the tibia - foot with the tibia - leg
@@ -122,10 +122,10 @@ void loop() {
 * M2x20mm socket head cap screw (2)
 
 ### Assembly steps
-* Take the assembled femur-shoulder and insert the servo horn bloc onto the servo horn of the shoulder's servo motor
+* Take the assembled femur-hip and insert the servo horn bloc onto the servo horn of the hip's servo motor
 * Tighten the servo horn with the 2 M2 screws
 * Insert the bearing into the bearing bloc
-* Insert the bearing onto the shoulder's pivot cylinder
+* Insert the bearing onto the hip's pivot cylinder
 
 # Body Assembly
 This section explains how to assemble the robot's body. It is suggested to follow these instructions in the order they are shown to facilitate the assembly process. It is also recommended to prepare the protoboard and add all the necessary wires before installing it into the body.
