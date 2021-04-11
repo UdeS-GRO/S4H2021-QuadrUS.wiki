@@ -23,7 +23,8 @@ void setup() {
     position[i] = initPositions[i] + configurableJointDefinition[i];
   }
   moveMotor(initPositions);
-  moveMotor(configurableJointDefinition);
+  moveMotor(position);
   rosInit();
 }
 ```
+- For each joint, one at a time, change the values in the **configurableJointDefinition** array to find the maximal and minimal range (you should be careful not to break the robot by starting with small increments). For some joint, the other leg on the same side must be moved out of the way to reach full range.
