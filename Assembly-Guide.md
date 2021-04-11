@@ -10,7 +10,7 @@ The killswitch should be installed firmly on the power supply, we used tie wraps
 ![killswitch_installation](https://user-images.githubusercontent.com/56129292/114315390-cbe94380-9acc-11eb-8c02-501c103b569d.jpg)
 
 ## Protoboard soldering
-The protoboard will be used to feed power to the servo motors and manage PWM and feeback wiring. The tracks on the board must be as follow:
+The protoboard will be used to feed power to the servo motors and manage PWM and feeback wiring. The tracks on the board must be as follow: <br>
 ![schema_protoboard](https://user-images.githubusercontent.com/77740867/114317794-d1985680-9ad7-11eb-8a15-df79128f7858.jpg)
 
 ## Hip, Femur and Tibia servo motor calibration
