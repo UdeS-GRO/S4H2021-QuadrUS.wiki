@@ -67,6 +67,6 @@ Parts to print :
 * 2x [Right Motor Support Tibia](https://github.com/olivierfournier2/S4H2021-QuadrUS/blob/main/CAD/Jambe%20droite/Tibia_V3_D-Stock-Tibia_V3-2.STL)
 * 12x [Bearing Shaft](https://github.com/olivierfournier2/S4H2021-QuadrUS/blob/main/CAD/Jambe%20droite/Hanche_V3_D%20-%20Cylinde_bearing-1.STL)
 * 4x [Hinges](https://github.com/olivierfournier2/S4H2021-QuadrUS/blob/main/CAD/Corps/Hinge.STL)
-* 4x [Foot ends](https://github.com/olivierfournier2/S4H2021-QuadrUS/blob/main/CAD/Jambet%20gauche/Embout_TPE_V3.STL) **
+* 4x [Foot ends](https://github.com/olivierfournier2/S4H2021-QuadrUS/blob/main/CAD/Jambe%20gauche/Embout_TPE_V3.STL) **
 
 ** All parts can be printed with your choice of material, we used PLA. The **foot ends** must be printed with a flexible filament, we used TPU.
