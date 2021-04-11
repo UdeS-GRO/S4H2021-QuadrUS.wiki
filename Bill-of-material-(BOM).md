@@ -29,11 +29,10 @@ Electrical wiring :
 Hardware :
 * Bolts :
    * 8x M3x8mm Socket Head
-   * 30x M3x8mm Woodscrew
+   * 34x M3x8mm Woodscrew
    * 8x M3x16mm Socket Head
    * 8x M3x20mm Socket Head
    * 8x M3x30mm Socket Head
-   * 4x M3x10mm Woodscrew
    * 20x M4x25mm Socket Head
    * 12x M4x30mm Socket Head
    * 16x M5x50mm Socket Head
