@@ -57,7 +57,7 @@ Parts to print :
 * 2x [Servo Horn Support @ Right Hip](https://github.com/olivierfournier2/S4H2021-QuadrUS/blob/main/CAD/Jambe%20droite/Hanche_V3_D2-Stock-Hanche_V3-1.STL)
 * 2x [Bearing Shaft Support @ Left Knee](https://github.com/olivierfournier2/S4H2021-QuadrUS/blob/main/CAD/Jambe%20gauche/Femur_V3-Bearing.STL)
 * 2x [Servo Horn Support @ Left Knee](https://github.com/olivierfournier2/S4H2021-QuadrUS/blob/main/CAD/Jambe%20gauche/Femur_V3-Helice.STL)
-* 2x [Bearing Shaft Support @ Right Knee](https://github.com/olivierfournier2/S4H2021-QuadrUS/blob/main/CAD/Jambe%20gauche/Femur_V3_D-Stock-Femur_V3-2.STL)
+* 2x [Bearing Shaft Support @ Right Knee](https://github.com/olivierfournier2/S4H2021-QuadrUS/blob/main/CAD/Jambe%20droite/Femur_V3_D-Stock-Femur_V3-2.STL)
 * 2x [Servo Horn Support @ Right Knee](https://github.com/olivierfournier2/S4H2021-QuadrUS/blob/main/CAD/Jambe%20droite/Femur_V3_D-Stock-Femur_V3-3.STL)
 * 2x [Left Femur](https://github.com/olivierfournier2/S4H2021-QuadrUS/blob/main/CAD/Jambe%20gauche/Femur_V3-Femur.STL)
 * 2x [Right Femur](https://github.com/olivierfournier2/S4H2021-QuadrUS/blob/main/CAD/Jambe%20droite/Femur_V3_D-Stock-Femur_V3-1.STL)
