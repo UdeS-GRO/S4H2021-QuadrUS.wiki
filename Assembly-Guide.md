@@ -34,23 +34,24 @@ void loop() {
 * 1x Servo motor driver
 * 12x Servo motor horn
 
+*** Add general wiring connections between power supply, step down, protoboard and arduino
 
 ### Hip servo motor calibration assembly steps
-* Connect 4 servos to the motor driver and power supply
+* Connect 4 servos to the protoboard (feedback connections are not necessary)
 * Send a 135 degrees target to the servo motors
 * Insert the motor horns on the rotating shafts of the servo motors at a 90 degree angle
   * Two of each at opposite sides for right and left side legs (See image for reference)
 ![hip_calib](https://user-images.githubusercontent.com/56129292/114315019-208bbf00-9acb-11eb-9ba0-e6977aacbd47.jpg)
 
 ### Femur servo motor calibration assembly steps
-* Connect 4 servos to the motor driver and power supply
+* Connect 4 servos to the protoboard (feedback connections are not necessary)
 * Send a 135 degrees target to the servo motors
 * Insert the motor horns on the rotating shafts of the servo motors at a 90 degree angle
   * Two of each at opposite sides for right and left side legs (See image for reference)
 ![femur_calib](https://user-images.githubusercontent.com/56129292/114315030-22558280-9acb-11eb-94e6-fcfae0aeb883.jpg)
 
 ### Tibia servo motor calibration assembly steps
-* Connect 4 servos to the motor driver and power supply
+* Connect 4 servos to the protoboard (feedback connections are not necessary)
 * Send a 135 degrees target to the servo motors
 * Insert the motor horns on the rotating shafts of the servo motors at a 45 degree angle
   * Two of each at opposite sides for right and left side legs (See image for reference)
@@ -59,7 +60,7 @@ void loop() {
 # Leg Assembly
 This section explains how to assemble the robot's legs. It is suggested to follow these instructions in the order they are shown to facilitate the assembly process. The steps to follow are the same for the right and left side legs.
 
-Assemble all the 3D prints needed for the 4 legs.
+Regroup all the 3D prints needed for the 4 legs.
 ![3d_prints_layed_out](https://user-images.githubusercontent.com/56129292/114315018-1ff32880-9acb-11eb-834b-597e6b9e701b.jpg)
 
 
@@ -80,16 +81,16 @@ Assemble all the 3D prints needed for the 4 legs.
 ![Femur_Installation](https://user-images.githubusercontent.com/56129292/114315028-22558280-9acb-11eb-9490-ad0dee42ef00.jpg)
 ### Hip
 #### Parts needed
-* Hip - servo motor part (1)
-* Hip - bearing part (1)
-* Servo motor (1)
-* Bearing (1)
-* M2x12mm socket head cap screw (2)
-* M3x30mm socket head cap screw (2)
-* M3 nut (2)
-* M4x20mm socket head cap screw (2)
-* M4 nut (2)
-* Pivot cylinder (1)
+* 1x Hip - servo motor part 
+* 1x Hip - bearing part 
+* 1x Servo motor 
+* 1x Bearing 
+* 2x M2x12mm socket head cap screw 
+* 2x M3x30mm socket head cap screw 
+* 2x M3 nut 
+* 2x M4x20mm socket head cap screw 
+* 2x M4 nut 
+* 1x Pivot cylinder 
 
 #### Assembly steps
 * Tighten the servo horn of the previously assembled motor with the 2 M2 screws
@@ -112,20 +113,20 @@ Assemble all the 3D prints needed for the 4 legs.
 
 ### Tibia
 #### Parts needed
-* Tibia - leg (1)
-* Tibia - bearing part (1)
-* Tibia - foot (1)
-* Knee - bearing part (1)
-* Knee - servo horn part (1)
-* Servo motor (1)
-* Bearing (1)
-* M2x8mm socket head cap screw (2)
-* M3x15mm screw (1)
-* M3 flat washer (1)
-* M4x25mm socket head cap screw (1)
-* M4x30mm socket head cap screw (3)
-* M4 nut (4)
-* Pivot cylinder (1)
+* 1x Tibia - leg 
+* 1x Tibia - bearing part 
+* 1x Tibia - foot 
+* 1x Knee - bearing part 
+* 1x Knee - servo horn part 
+* 1x Servo motor 
+* 1x Bearing 
+* 2x M2x8mm socket head cap screw 
+* 1x M3x15mm screw 
+* 1x M3 flat washer 
+* 1x M4x25mm socket head cap screw 
+* 3x M4x30mm socket head cap screw 
+* 4x M4 nut 
+* 1x Pivot cylinder 
 
 #### Assembly steps
 * Insert the servo motor into the tibia - leg
@@ -147,10 +148,10 @@ Assemble all the 3D prints needed for the 4 legs.
 
 ### Body fixtures
 #### Parts needed
-* Servo horn bloc (1)
-* Bearing bloc (2)
-* Bearing (1)
-* M2x20mm socket head cap screw (2)
+* 1x Servo horn bloc 
+* 2x Bearing bloc 
+* 1x Bearing 
+* 2x M2x20mm socket head cap screw 
 
 #### Assembly steps
 * Take the assembled femur-hip and insert the servo horn bloc onto the servo horn of the hip's servo motor
@@ -163,15 +164,15 @@ This section explains how to assemble the robot's body. It is suggested to follo
 
 ### Assembling the wooden body
 #### Parts needed
-* Top body part (1)
-* Bottom body part (1)
-* Longitudinal beam (2)
-* Access panel (2)
-* Access panel hinge (2)
-* Access panel lock (2)
-* C-clamp (4)
+* 1x Top body part 
+* 1x Bottom body part 
+* 2x Longitudinal beam 
+* 2x Access panel 
+* 2x Access panel hinge 
+* 2x Access panel lock 
+* 4x C-clamp 
+* 2x M3x8mm screw 
 * Wood glue
-* M3x8mm screw (2)
 
 #### Assembly steps
 * Add glue to the top body part along both of the longitudinal holes
@@ -186,12 +187,12 @@ This section explains how to assemble the robot's body. It is suggested to follo
 
 ### Adding the electrical components
 #### Parts needed
-* Arduino (1)
-* Raspberry Pi (1)
-* Servo motor driver (1)
-* Protoboard (1)
-* Step-down converter (2)
-* M3x8mm screw (12)
+* 1x Arduino (1)
+* 1x Raspberry Pi (1)
+* 1x Servo motor driver (1)
+* 1x Protoboard (1)
+* 2x Step-down converter (2)
+* 12x M3x8mm screw (12)
 
 #### Assembly steps (INCOMPLETE)
 Refer to CAD for electrical component locations.
