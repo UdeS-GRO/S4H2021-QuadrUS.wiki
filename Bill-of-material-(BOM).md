@@ -50,14 +50,14 @@ Hardware :
    * Protoboard 10cm x 9cm
 
 Parts to print :
-* 4x [Bearing Support @ Body](https://github.com/olivierfournier2/S4H2021-QuadrUS/blob/main/CAD/Body/Bloc_bearing.STL)
-* 4x [Servo Horn Support @ Body](https://github.com/olivierfournier2/S4H2021-QuadrUS/blob/main/CAD/Body/Bloc_helice.STL)
-* 2x [Bearing Support @ Left Hip](https://github.com/olivierfournier2/S4H2021-QuadrUS/blob/main/CAD/Left%20Leg/Hanche_V3-Hanche_bearing.STL)
-* 2x [Servo Horn Support @ Left Hip](https://github.com/olivierfournier2/S4H2021-QuadrUS/blob/main/CAD/Left%20Leg/Hanche_V3-Hanche_helice.STL)
-* 2x [Bearing Support @ Right Hip](https://github.com/olivierfournier2/S4H2021-QuadrUS/blob/main/CAD/Right%20Leg/Hanche_V3_D2-Stock-Hanche_V3-2.STL)
-* 2x [Servo Horn Support @ Right Hip](https://github.com/olivierfournier2/S4H2021-QuadrUS/blob/main/CAD/Right%20Leg/Hanche_V3_D2-Stock-Hanche_V3-1.STL)
-* 2x [Shaft for Bearing Support @ Left Knee](https://github.com/olivierfournier2/S4H2021-QuadrUS/blob/main/CAD/Left%20Leg/Femur_V3-Bearing.STL)
-* 2x [Servo Horn Support @ Left Knee](https://github.com/olivierfournier2/S4H2021-QuadrUS/blob/main/CAD/Left%20Leg/Femur_V3-Helice.STL)
+* 4x [Bearing Support @ Body](https://github.com/olivierfournier2/S4H2021-QuadrUS/blob/main/CAD/Corps/Bloc_bearing.STL)
+* 4x [Servo Horn Support @ Body](https://github.com/olivierfournier2/S4H2021-QuadrUS/blob/main/CAD/Corps/Bloc_helice.STL)
+* 2x [Bearing Support @ Left Hip](https://github.com/olivierfournier2/S4H2021-QuadrUS/blob/main/CAD/Jambe%20Gauche/Hanche_V3-Hanche_bearing.STL)
+* 2x [Servo Horn Support @ Left Hip](https://github.com/olivierfournier2/S4H2021-QuadrUS/blob/main/CAD/Jambe%20Gauche/Hanche_V3-Hanche_helice.STL)
+* 2x [Bearing Support @ Right Hip](https://github.com/olivierfournier2/S4H2021-QuadrUS/blob/main/CAD/Jambe%20Droite/Hanche_V3_D2-Stock-Hanche_V3-2.STL)
+* 2x [Servo Horn Support @ Right Hip](https://github.com/olivierfournier2/S4H2021-QuadrUS/blob/main/CAD/Jambe%20Droite/Hanche_V3_D2-Stock-Hanche_V3-1.STL)
+* 2x [Shaft for Bearing Support @ Left Knee](https://github.com/olivierfournier2/S4H2021-QuadrUS/blob/main/CAD/Jambe%20Gauche/Femur_V3-Bearing.STL)
+* 2x [Servo Horn Support @ Left Knee](https://github.com/olivierfournier2/S4H2021-QuadrUS/blob/main/CAD/Jambe%20Gauche/Femur_V3-Helice.STL)
 * 2x [Shaft for Bearing Support @ Right Knee](https://github.com/olivierfournier2/S4H2021-QuadrUS/blob/main/CAD/Right%20Leg/Femur_V3_D-Stock-Femur_V3-2.STL)
 * 2x [Servo Horn Support @ Right Knee](https://github.com/olivierfournier2/S4H2021-QuadrUS/blob/main/CAD/Right%20Leg/Femur_V3_D-Stock-Femur_V3-3.STL)
 * 2x [Left Femur](https://github.com/olivierfournier2/S4H2021-QuadrUS/blob/main/CAD/Left%20Leg/Femur_V3-Femur.STL)
