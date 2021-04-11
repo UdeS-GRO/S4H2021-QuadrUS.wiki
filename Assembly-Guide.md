@@ -25,7 +25,7 @@ void loop() {
 
 
 ### Parts needed
-* Appropriate electrical wires for electrical connections
+* Appropriate electrical wires for the electrical connections
 * 1x Arduino Mega2560
 * 1x Power supply
 * 1x Step-down converter to 6.8V
@@ -64,17 +64,19 @@ Assemble all the 3D prints needed for the 4 legs.
 
 ### Femur
 #### Parts needed
-* Femur (1)
-* Servo motor (1)
-* Pivot cylinder (1)
-* M4x25mm socket head cap screw (2)
-* M4 nut (2)
+* 1x Femur
+* 1x Servo motor
+* 1x Pivot cylinder
+* 2x M4x25mm socket head cap screw
+* 2x M4 nut
 
 #### Assembly steps
 * Insert the servo motor into the Femur
 * Add 1 M4 screw on both extremities of the servo motor
 * Tighten both screws with the M4 nuts
 * Insert a pivot cylinder in the Femur
+
+![Femur_Installation](https://user-images.githubusercontent.com/56129292/114315027-21bcec00-9acb-11eb-923e-d6a89e72e45b.jpg)
 
 ### Hip
 #### Parts needed
@@ -90,8 +92,12 @@ Assemble all the 3D prints needed for the 4 legs.
 * Pivot cylinder (1)
 
 #### Assembly steps
-* Insert the motor horn of the servo motor previously assembled with the Femur into the hip - servo motor part
-* Tighten the servo horn with the 2 M2 screws
+* Tighten the servo horn of the previously assembled motor with the 2 M2 screws
+* Insert the motor horn into the hip
+![assembled_into_hip](https://user-images.githubusercontent.com/56129292/114315026-21bcec00-9acb-11eb-8852-2d3668ad3ebd.jpg)
+<br> Here is a close-up without the Femur to show this assembly step.
+![close-up](https://user-images.githubusercontent.com/56129292/114315029-22558280-9acb-11eb-8f4e-4e647d719c3c.jpg)
+
 * Insert a servo motor into the hip - servo motor part
 * Add 1 M4 screw on both extremities of the servo motor
 * Tighten both screws with the M4 nuts
