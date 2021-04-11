@@ -15,6 +15,17 @@ Parts to cut :
 * 2x [Sides of Body](https://github.com/olivierfournier2/S4H2021-QuadrUS/blob/main/CAD/Body/SidesOFBody.DXF)
 * 2x [Locks](https://github.com/olivierfournier2/S4H2021-QuadrUS/blob/main/CAD/Body/Lock.DXF)
 
+Electrical wiring : 
+* Wire : 
+   * 3 m of red 14 AWG (rated for 15 amps)
+   * 3 m of black 14 AWG (rated for 15 amps)
+   * 30 cm of red 10 AWG (rated for 30 amps) or 12 AWG (rated for 20 amps)
+   * 30 cm of black 10 AWG (rated for 30 amps) or 12 AWG (rated for 20 amps)
+   * Red 22 AWG (rated for 3 amps)
+   * Black 22 AWG (rated for 3 amps) 
+   * White 22 AWG (rated for 3 amps)
+   * Purple 22 AWG (rated for 3 amps)
+
 Hardware :
 * Bolts :
    * 8x M3x8mm Socket Head
