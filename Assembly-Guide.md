@@ -5,7 +5,7 @@ The killswitch should be installed before beginning the assembly. The wiring con
 The killswitch should be installed firmly on the power supply, we used tie wraps as shown below.
 ![killswitch_installation](https://user-images.githubusercontent.com/56129292/114315390-cbe94380-9acc-11eb-8c02-501c103b569d.jpg)
 
-## Hip, Femur and Tibia servo motor calibration before assembly
+## Hip, Femur and Tibia servo motor calibration
 The servo motors must be calibrated before being assembled to ensure optimal operating ranges. The code used to calibrate the servo motors is available in the [Assembly Sub-Folder](https://github.com/olivierfournier2/S4H2021-QuadrUS/blob/main/Assembly/Setup_135/Setup_135.ino). The only thing to do is to plug the motor to be calibrated into its corresponding output in the PWM Servo Driver and change the **index 0** in the code below to the same index.
 
 ```
