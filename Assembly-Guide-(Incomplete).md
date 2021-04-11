@@ -1,7 +1,7 @@
 # Leg Assembly
 This section explains how to assemble the robot's legs. It is suggested to follow these instructions in the order they are shown to facilitate the assembly process. The steps to follow are the same for the right and left side legs.
 
-## Shoulder, Humerus and Tibia servo motor calibration before assembly
+## Shoulder, Femur and Tibia servo motor calibration before assembly
 The servo motors must be calibrated before being assembled to ensure optimal operating ranges. The code used to calibrate the servo motors is available in the [Assembly Sub-Folder](https://github.com/olivierfournier2/S4H2021-QuadrUS/blob/main/Assembly/Setup_135/Setup_135.ino). The only thing to do is to plug the motor to be calibrated into its corresponding output in the PWM Servo Driver and change the **index 0** in the code below to the same index.
 
 ```
@@ -28,7 +28,7 @@ void loop() {
 * Insert the motor horns on the rotating shafts of the servo motors at a 90 degree angle
   * Two of each at opposite sides for right and left side legs (See image for reference)
 
-### Humerus servo motor calibration assembly steps
+### Femur servo motor calibration assembly steps
 * Connect 4 servos to the motor driver and power supply
 * Send a 135 degrees target to the servo motors
 * Insert the motor horns on the rotating shafts of the servo motors at a 90 degree angle
@@ -40,19 +40,19 @@ void loop() {
 * Insert the motor horns on the rotating shafts of the servo motors at a 45 degree angle
   * Two of each at opposite sides for right and left side legs (See image for reference)
 
-## Humerus
+## Femur
 ### Parts needed
-* Humerus (1)
+* Femur (1)
 * Servo motor (1)
 * Pivot cylinder (1)
 * M4x25mm socket head cap screw (2)
 * M4 nut (2)
 
 ### Assembly steps
-* Insert the servo motor into the humerus
+* Insert the servo motor into the Femur
 * Add 1 M4 screw on both extremities of the servo motor
 * Tighten both screws with the M4 nuts
-* Insert a pivot cylinder in the humerus
+* Insert a pivot cylinder in the Femur
 
 ## Shoulder
 ### Parts needed
@@ -68,14 +68,14 @@ void loop() {
 * Pivot cylinder (1)
 
 ### Assembly steps
-* Insert the motor horn of the servo motor previously assembled with the humerus into the shoulder - servo motor part
+* Insert the motor horn of the servo motor previously assembled with the Femur into the shoulder - servo motor part
 * Tighten the servo horn with the 2 M2 screws
 * Insert a servo motor into the shoulder - servo motor part
 * Add 1 M4 screw on both extremities of the servo motor
 * Tighten both screws with the M4 nuts
 * Insert a pivot cylinder in the shoulder - servo motor part
 * Add the bearing into the shoulder - bearing part
-* Insert the bearing into the pivot cylinder located on the humerus
+* Insert the bearing into the pivot cylinder located on the Femur
 * Align both shoulder parts and add both M3 screws
 * Tighten both screws with the M3 nuts
 
@@ -107,8 +107,8 @@ void loop() {
 * Insert the bearing into the tibia - bearing part
 * Insert the pivot cylinder into the bearing
 * Insert the pivot cylinder into the knee - bearing part
-* Take the assembled humerus-shoulder and align the humerus holes with the knee holes
-* Add 2 M4 screws into the knee parts and the humerus
+* Take the assembled femur-shoulder and align the femur holes with the knee holes
+* Add 2 M4 screws into the knee parts and the femur
 * Tighten both screws with the M4 nuts
 * Align the tibia - foot with the tibia - leg
 * Insert the M3 flat washer in the foot's hole
@@ -122,7 +122,7 @@ void loop() {
 * M2x20mm socket head cap screw (2)
 
 ### Assembly steps
-* Take the assembled humerus-shoulder and insert the servo horn bloc onto the servo horn of the shoulder's servo motor
+* Take the assembled femur-shoulder and insert the servo horn bloc onto the servo horn of the shoulder's servo motor
 * Tighten the servo horn with the 2 M2 screws
 * Insert the bearing into the bearing bloc
 * Insert the bearing onto the shoulder's pivot cylinder
