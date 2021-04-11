@@ -27,7 +27,7 @@ Electrical wiring :
    * Purple 22 AWG (rated for 3 amps)
    * 20" long USB cable (shorter may be ideal)
    * 20" long USB-C cable (will be cut)
-
+   * C13 Power Cord (Computer Power Supply) (will be cut)
 
 Hardware :
 * Bolts :
