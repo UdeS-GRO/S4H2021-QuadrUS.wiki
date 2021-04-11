@@ -7,6 +7,7 @@ Here is a list of tools required to assemble the robot.
 * C-clamps
 * Laser cutter
 * Screw drivers
+* Long nose pliers
 * Soldering iron
 * Wire stripper
 * Wood glue
