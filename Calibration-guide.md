@@ -1,15 +1,18 @@
 # Calibration of the the robot after assembly
-In the **include folder** situated in the Arduino code, there is an array named **compensationArrayMec** in **qd_hw_config.h** to add small compensations to every joints and calibrate the initial position.
+In **[qd_hw_config.h](https://github.com/olivierfournier2/S4H2021-QuadrUS/blob/main/arduino/include/qd_hw_config.h)** inside the **include folder** situated in the Arduino code, there is an array named **compensationArrayMec** to add small compensations to every joints and calibrate the initial position.
 ## How to calibrate the initial position (mechanical compensations) :
 - Send the code to the Arduino as it is with PlatformIO (this line should be in the setup **moveMotor(initPositions);**)
 - The robot should be in his initial position but with slight offsets (_Hip and Tibia_ **parallel** to the body | _Femur_ **perpendicular** to the body)
 - Play with the values in **compensationArrayMec** to get rid of these offsets and get a straight initial position
 # **_Pt ajouter les sens de rotation_**
 # Calibrating the joint limits
-**This step should be done after the calibration of the initial position**. In the same file as the previous step (**qd_hw_config.h**) there is a two dimensional array named **jointLimit** where the angle values are in degrees. Each joint as an upper and lower angle limit to set to protect the robot from colliding with itself.
+**This step should be done after the calibration of the initial position**. In the same file as the previous step (**[qd_hw_config.h](https://github.com/olivierfournier2/S4H2021-QuadrUS/blob/main/arduino/include/qd_hw_config.h)**) there is a two dimensional array named **jointLimit** where the angle values are in degrees. Each joint as an upper and lower angle limit to set to protect the robot from colliding with itself.
 ## How to calibrate the joint limits :
-- Add these two arrays as global variables in the **[main.cpp](https://github.com/olivierfournier2/S4H2021-QuadrUS/blob/main/arduino/src/main.cpp)** file of the Arduino code : `float configurableJointDefinition[12] = {0,0,0,0,0,0,0,0,0,0,0,0};` `
-float position[12];`
+- Add these two arrays as global variables in the **[main.cpp](https://github.com/olivierfournier2/S4H2021-QuadrUS/blob/main/arduino/src/main.cpp)** file of the Arduino code : 
+```
+float configurableJointDefinition[12] = {0,0,0,0,0,0,0,0,0,0,0,0};
+float position[12];
+```
 - Replace the setup with this one (keep the previous setup to restore it after the calibration) : 
 ```
 void setup() {
