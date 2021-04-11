@@ -1,2 +1,2 @@
 # Leg Anatomy
-![Leg Anatomy](https://user-images.githubusercontent.com/55956546/113496673-0b5ed100-94ca-11eb-96a2-55789f73506b.JPG)
+![jambe_CAD](https://user-images.githubusercontent.com/77740867/114309278-ac462100-9ab4-11eb-8d0d-ee31c9ab9422.png)
