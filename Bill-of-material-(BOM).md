@@ -43,7 +43,7 @@ Hardware :
    * 16x M5
 
 * Misc :
-   * 12x Bearing --> ID: 1/4" OD: 1/2"
+   * 12x Flanged Bearing --> ID: 1/4" OD: 1/2"
    * 16x M5 Washers
    * Dupont Connector Set
    * Protoboard 10cm x 9cm
