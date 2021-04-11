@@ -10,7 +10,7 @@ In **[qd_hw_config.h](https://github.com/olivierfournier2/S4H2021-QuadrUS/blob/m
 ### Left side
 ![gauche_sensRot](https://user-images.githubusercontent.com/47148769/114313888-6abe7180-9ac6-11eb-95bf-4c478a6af053.png)
 # Calibrating the joint limits
-**This step should be done after the calibration of the initial position**. In the same file as the previous step (**[qd_hw_config.h](https://github.com/olivierfournier2/S4H2021-QuadrUS/blob/main/arduino/include/qd_hw_config.h)**) there is a two dimensional array named **jointLimit** where the angle values are in degrees. Each joint as an upper and lower angle limit to set to protect the robot from colliding with itself.
+**This step should be done after the calibration of the initial position**. In the same file as the previous step (**[qd_hw_config.h](https://github.com/olivierfournier2/S4H2021-QuadrUS/blob/main/arduino/include/qd_hw_config.h)**) there is a two dimensional array named **jointLimit** where the angle values are in degrees. Each joint has an upper and lower angle limit to set to protect the robot from colliding with itself.
 ## How to calibrate the joint limits :
 - Add these two arrays as global variables in the **[main.cpp](https://github.com/olivierfournier2/S4H2021-QuadrUS/blob/main/arduino/src/main.cpp)** file of the Arduino code : 
 ```
