@@ -28,4 +28,10 @@ void setup() {
 }
 ```
 - For each joint, one at a time, change the values in the **configurableJointDefinition** array to find the maximal and minimal range (you should be careful not to break the robot by starting with small increments). For some joints, the other leg on the same side must be moved out of the way to reach full range.
-- Once a limit is found, copy it in the two dimensional array **jointLimit** (**[qd_hw_config.h](https://github.com/olivierfournier2/S4H2021-QuadrUS/blob/main/arduino/include/qd_hw_config.h)**) at the right place.
+- Once a limit is found, copy it in the two dimensional array **jointLimit** (**[qd_hw_config.h](https://github.com/olivierfournier2/S4H2021-QuadrUS/blob/main/arduino/include/qd_hw_config.h)**) at the right place :
+```
+int jointLimit[12][2] = { {J0 min, J0 max}, {J1 min, J1 max}, {J2 min, J2 max},
+                          {J3 min, J3 max}, {J4 min, J4 max}, {J5 min, J5 max},
+                          {J6 min, J6 max}, {J7 min, J7 max}, {J8 min, J8 max},
+                          {J9 min, J9 max}, {J10 min, J10 max}, {J11 min, J11 max} };
+```
