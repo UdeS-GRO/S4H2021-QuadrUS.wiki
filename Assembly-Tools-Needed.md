@@ -1,7 +1,6 @@
 Here is a list of tools required to assemble the robot.
 
 * Allen keys for:
-  * M2 screws
   * M3 screws
   * M4 screws
   * M5 screws
