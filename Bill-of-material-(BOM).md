@@ -18,7 +18,7 @@ Parts to cut :
 Hardware :
 * Bolts :
    * 8x M3x8mm Socket Head
-   * 18x M3x8mm Woodscrew
+   * 30x M3x8mm Woodscrew
    * 8x M3x16mm Socket Head
    * 8x M3x20mm Socket Head
    * 8x M3x30mm Socket Head
