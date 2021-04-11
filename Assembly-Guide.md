@@ -17,7 +17,7 @@ void loop() {
 * Appropriate electrical wires for electrical connections
 * 1x Arduino Mega2560
 * 1x Power supply
-* 1x Sep-down converter to 6.8V
+* 1x Step-down converter to 6.8V
 * 12x Servo motor
 * 1x Servo motor driver
 * 12x Servo motor horn
