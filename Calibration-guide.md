@@ -5,7 +5,10 @@ In **[qd_hw_config.h](https://github.com/olivierfournier2/S4H2021-QuadrUS/blob/m
 - The robot should be in his initial position but with slight offsets (_Hip and Tibia_ **parallel** to the body | _Femur_ **perpendicular** to the body)
 - Play with the values in **compensationArrayMec** to get rid of these offsets and get a straight initial position
 # Rotations orientation of the joints
-
+### Right side
+![droit_sensRot](https://user-images.githubusercontent.com/47148769/114313886-68f4ae00-9ac6-11eb-86f0-1dc86139d31f.png)
+### Left side
+![gauche_sensRot](https://user-images.githubusercontent.com/47148769/114313888-6abe7180-9ac6-11eb-95bf-4c478a6af053.png)
 # Calibrating the joint limits
 **This step should be done after the calibration of the initial position**. In the same file as the previous step (**[qd_hw_config.h](https://github.com/olivierfournier2/S4H2021-QuadrUS/blob/main/arduino/include/qd_hw_config.h)**) there is a two dimensional array named **jointLimit** where the angle values are in degrees. Each joint as an upper and lower angle limit to set to protect the robot from colliding with itself.
 ## How to calibrate the joint limits :
