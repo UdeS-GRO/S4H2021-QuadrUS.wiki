@@ -119,7 +119,7 @@ The servo motors must be calibrated before being assembled to ensure optimal ope
 * Insert the bearing onto the shoulder's pivot cylinder
 
 # Body Assembly
-This section explains how to assemble the robot's body. It is suggested to follow these instructions in the order they are shown to facilitate the assembly process.
+This section explains how to assemble the robot's body. It is suggested to follow these instructions in the order they are shown to facilitate the assembly process. It is also recommended to prepare the protoboard and add all the necessary wires before installing it into the body.
 
 ## Assembling the wooden body
 ### Parts needed
@@ -142,8 +142,22 @@ This section explains how to assemble the robot's body. It is suggested to follo
 * Add glue to the bottom body part along both of the longitudinal holes
 * Insert the longitudinal beams into the bottom body part longitudinal holes
   * Use hammer to ease insertion of the beams
-* Hold the parts together with C-clamps for as long as recommended by the glue manufacturer
-* 
+* Hold the parts together with C-clamps for as long as recommended by the glue manufacturer 
 
 ## Adding the electrical components
 ### Parts needed
+* Arduino (1)
+* Raspberry Pi (1)
+* Servo motor driver (1)
+* Protoboard (1)
+* Step-down converter (2)
+* M3x8mm screw (12)
+
+### Assembly steps (INCOMPLETE)
+Refer to CAD for electrical component locations.
+* Add both step-downs
+* Connect PWM of protoboard to servo motor driver
+* Add protoboard and servo motor driver
+* Add Arduino
+* Connect all Arduino necessary connections
+* Connect step-down + and -
