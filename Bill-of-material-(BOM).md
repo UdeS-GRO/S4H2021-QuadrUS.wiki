@@ -46,6 +46,7 @@ Hardware :
 * Misc :
    * 12x Bearing --> ID: 1/4" OD: 1/2"
    * 16x M5 Washers
+   * Dupont Connector Set
 
 Parts to print :
 * 4x [Bearing Support @ Body](https://github.com/olivierfournier2/S4H2021-QuadrUS/blob/main/CAD/Body/Bloc_bearing.STL)
