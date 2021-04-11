@@ -1,8 +1,7 @@
 
 
 ![30](https://user-images.githubusercontent.com/56129292/114315020-208bbf00-9acb-11eb-8cdf-cb049a240bec.jpg)
-![29](https://user-images.githubusercontent.com/56129292/114315022-21245580-9acb-11eb-9711-2de7c5c2278d.jpg)
-![28](https://user-images.githubusercontent.com/56129292/114315023-21245580-9acb-11eb-9c54-7164012e8237.jpg)
+
 ![27](https://user-images.githubusercontent.com/56129292/114315024-21bcec00-9acb-11eb-9a8f-b65c1286fe56.jpg)
 
 
