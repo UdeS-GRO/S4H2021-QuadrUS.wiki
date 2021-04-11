@@ -35,3 +35,4 @@ int jointLimit[12][2] = { {J0 min, J0 max}, {J1 min, J1 max}, {J2 min, J2 max},
                           {J6 min, J6 max}, {J7 min, J7 max}, {J8 min, J8 max},
                           {J9 min, J9 max}, {J10 min, J10 max}, {J11 min, J11 max} };
 ```
+The calibration is now done, restore the code back to normal.
