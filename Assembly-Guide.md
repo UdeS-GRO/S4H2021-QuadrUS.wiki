@@ -239,7 +239,7 @@ _Repeat the following steps for each leg_
 * 1x Step-down converter 6.8V
 * 12x M3x8mm screw
 
-#### Assembly steps (INCOMPLETE)
+#### Assembly steps
 _Refer to CAD for electrical component locations._ <br>
 _Refer to the [electrical schematic section](https://github.com/olivierfournier2/S4H2021-QuadrUS/wiki/Electrical-schematic) for the electrical connections between the components_ <br>
 Inside the body : 
