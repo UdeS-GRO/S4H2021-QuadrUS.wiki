@@ -54,8 +54,8 @@ Hardware :
    * Protoboard 10cm x 9cm
 
 Parts to print :
-* 4x [Bearing Support bloc @ Body](https://github.com/olivierfournier2/S4H2021-QuadrUS/blob/main/CAD/Corps/Bloc_bearing.STL)
-* 4x [Servo Horn Support bloc @ Body](https://github.com/olivierfournier2/S4H2021-QuadrUS/blob/main/CAD/Corps/Bloc_helice.STL)
+* 4x [Bearing Support Bloc @ Body](https://github.com/olivierfournier2/S4H2021-QuadrUS/blob/main/CAD/Corps/Bloc_bearing.STL)
+* 4x [Servo Horn Support Bloc @ Body](https://github.com/olivierfournier2/S4H2021-QuadrUS/blob/main/CAD/Corps/Bloc_helice.STL)
 * 2x [Bearing Support @ Left Hip](https://github.com/olivierfournier2/S4H2021-QuadrUS/blob/main/CAD/Jambe%20gauche/Hanche_V3-Hanche_bearing.STL)
 * 2x [Servo Horn Support @ Left Hip](https://github.com/olivierfournier2/S4H2021-QuadrUS/blob/main/CAD/Jambe%20gauche/Hanche_V3-Hanche_helice.STL)
 * 2x [Bearing Support @ Right Hip](https://github.com/olivierfournier2/S4H2021-QuadrUS/blob/main/CAD/Jambe%20droite/Hanche_V3_D2-Stock-Hanche_V3-2.STL)
