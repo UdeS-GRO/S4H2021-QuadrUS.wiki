@@ -240,14 +240,15 @@ _Repeat the following steps for each leg_
 * 12x M3x8mm screw
 
 #### Assembly steps (INCOMPLETE)
-Refer to CAD for electrical component locations. <br>
-Refer to the [electrical schematic section](https://github.com/olivierfournier2/S4H2021-QuadrUS/wiki/Electrical-schematic) for the electrical connections between the components
+_Refer to CAD for electrical component locations._ <br>
+_Refer to the [electrical schematic section](https://github.com/olivierfournier2/S4H2021-QuadrUS/wiki/Electrical-schematic) for the electrical connections between the components_ <br>
 Inside the body : 
-* Add both step-downs
-* Connect PWM of protoboard to servo motor driver
-* Add protoboard and servo motor driver
-* Add Arduino
+* Install both step-downs
+* Connect the PWM wires of the protoboard to the servo motor driver
+* Install the protoboard and the servo motor driver
+* Install the Arduino
 * Make the necessary connections for the Arduino (feedback, drive, ground)
-* Connect 6.8V step-down + and - to the power supply
-* Connect the motor wiring to the apropriate calble from the protoboard
-* Add the Raspberry Pi and connect it to the 5V step-down with the USB cable
+* Connect the 6.8V step-down + and - to the power supply
+* Connect the motor wirings to the appropriate cable from the protoboard
+* Install the Raspberry Pi and connect it to the 5V step-down with the USB-C cable
+* Connect the Arduino to the Raspberry Pi with a USB cable
