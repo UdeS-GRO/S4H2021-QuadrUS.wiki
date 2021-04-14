@@ -241,9 +241,11 @@ _Repeat the following steps for each leg_
 
 #### Assembly steps (INCOMPLETE)
 Refer to CAD for electrical component locations.
+Refer to the [electrical scheme section](https://github.com/olivierfournier2/S4H2021-QuadrUS/wiki/Electrical-scheme) for the electrical connections between the components
+Inside the body : 
 * Add both step-downs
 * Connect PWM of protoboard to servo motor driver
 * Add protoboard and servo motor driver
 * Add Arduino
-* Connect all Arduino necessary connections
+* Make the necessary connections for the Arduino
 * Connect step-down + and -
