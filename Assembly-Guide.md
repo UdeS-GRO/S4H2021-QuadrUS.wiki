@@ -34,7 +34,8 @@ void loop() {
 * 1x Servo motor driver
 * 12x Servo motor horn
 
-*** Add general wiring connections between power supply, step down, protoboard and arduino
+Please refer to the [electrical scheme section](https://github.com/olivierfournier2/S4H2021-QuadrUS/wiki/Electrical-scheme) in order to do the appropriate wiring between the power supply, drive, arduino, motors, step down and protoboard. The feedback wiring is not necessary for this section.
+
 
 ### Hip servo motor calibration assembly steps
 * Connect 4 servos to the protoboard (feedback connections are not necessary)
