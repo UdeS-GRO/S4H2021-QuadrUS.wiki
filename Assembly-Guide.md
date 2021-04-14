@@ -179,6 +179,7 @@ Here is a view of the bloc assembled on the servo motor without the leg assemble
 * Insert the bearing onto the hip's pivot cylinder
 ![17](https://user-images.githubusercontent.com/56129292/114314612-6a73a580-9ac9-11eb-98b1-9eee8c127b6f.jpg) <br>
 
+**_Repeat all the previous steps (leg assembly) for each leg_**
 
 ## Body Assembly
 This section explains how to assemble the robot's body. It is suggested to follow these instructions in the order they are shown to facilitate the assembly process. It is also recommended to prepare the protoboard and add all the necessary wires before installing it into the body.
@@ -192,7 +193,7 @@ This section explains how to assemble the robot's body. It is suggested to follo
 * 2x Access panel hinge 
 * 2x Access panel lock 
 * 4x C-clamp 
-* 2x M3x8mm screw 
+* 20x M3x8mm wood screw
 * Wood glue
 
 #### Assembly steps
@@ -204,16 +205,39 @@ This section explains how to assemble the robot's body. It is suggested to follo
 * Add glue to the bottom body part along both of the longitudinal holes
 * Insert the longitudinal beams into the bottom body part longitudinal holes
   * Use hammer to ease insertion of the beams
-* Hold the parts together with C-clamps for as long as recommended by the glue manufacturer 
+* Hold the parts together with C-clamps for as long as recommended by the glue manufacturer (Make sure all the parts are well aligned before tightening)
+
+    _(refer to the picture below for acces pannels installation)_
+* Once the glue dried, install the panel hinges on the acces pannels with the wood screws
+* Drill 1 wood screw per pannel as a door knob
+* Fix the pannel hinges onto the body
+* Fix the pannel locks onto the body
+![access pannels](https://user-images.githubusercontent.com/77740867/114735301-07754f00-9d13-11eb-8c12-b565bd13a40d.jpg)
+
+### Fixing the legs onto the body
+#### Parts needed
+* 2x left leg assembled
+* 2x right leg assembled
+* 1x body assembled
+* 16x M5x50mm Socket Head
+* 16x M5 nuts
+
+#### Assembly steps
+_Repeat the following steps for each leg_
+* Insert the servo horn bloc and the bearing bloc attached to the hip into onto the body (between the top and bottom part). Make sure that the servo horn bloc is located to the front of the body
+* Fix the blocs with the M5x50mm socket head and tighten with the M5 nuts
+![leg-body assembly 1](https://user-images.githubusercontent.com/77740867/114737305-e44b9f00-9d14-11eb-95a8-4bb8d9e8e432.jpg)
+![eg-body assembly 2](https://user-images.githubusercontent.com/77740867/114737315-e6adf900-9d14-11eb-9da4-54f6657b02a7.jpg) <br>
 
 ### Adding the electrical components
 #### Parts needed
-* 1x Arduino (1)
-* 1x Raspberry Pi (1)
-* 1x Servo motor driver (1)
-* 1x Protoboard (1)
-* 2x Step-down converter (2)
-* 12x M3x8mm screw (12)
+* 1x Arduino 
+* 1x Raspberry Pi 
+* 1x Servo motor driver 
+* 1x Protoboard 
+* 1x Step-down converter 5V
+* 1x Step-down converter 6.8V
+* 12x M3x8mm screw
 
 #### Assembly steps (INCOMPLETE)
 Refer to CAD for electrical component locations.
