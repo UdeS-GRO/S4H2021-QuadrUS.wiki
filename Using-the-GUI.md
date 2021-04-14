@@ -6,7 +6,7 @@ The main page lets you select between :
 * Opening the simulation sub-window to select which simulation to run
 * Opening the real time control window to control a real-world QuadrUS robot (robot not included)
 
-![QuadrUS Home Screen](https://user-images.githubusercontent.com/56129292/114278975-44360300-9a00-11eb-8241-36d7f6098f72.png)
+![Main screen](https://user-images.githubusercontent.com/47148769/114743587-d26cfa80-9d1a-11eb-82a1-b99bb3ed5c51.png)
 
 ## Simulation window
 The simulation sub-window lets you select between :
