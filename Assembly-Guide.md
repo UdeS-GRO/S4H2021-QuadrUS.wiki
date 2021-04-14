@@ -247,5 +247,7 @@ Inside the body :
 * Connect PWM of protoboard to servo motor driver
 * Add protoboard and servo motor driver
 * Add Arduino
-* Make the necessary connections for the Arduino
-* Connect step-down + and -
+* Make the necessary connections for the Arduino (feedback, drive, ground)
+* Connect 6.8V step-down + and - to the power supply
+* Connect the motor wiring to the apropriate calble from the protoboard
+* Add the Raspberry Pi and connect it to the 5V step-down with the USB cable
