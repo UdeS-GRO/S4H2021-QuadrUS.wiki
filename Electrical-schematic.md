@@ -1,3 +1,3 @@
 # Wiring diagram
 This diagram presents all the electrical wiring between the components of the robot. 
-![wiring_connections](https://user-images.githubusercontent.com/77740867/114722655-fa069780-9d07-11eb-81dd-68a48fa51987.png)
+![Electrical_schematic](https://user-images.githubusercontent.com/47148769/114812878-e6e2de80-9d7e-11eb-9d0e-98c934772965.png)
